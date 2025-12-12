@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% set content_title = "Админка – заказы" %}
+{% block content %}
+
+<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+  <div class="text-muted">
+    Фильтр:
+    <a class="link-light" href="{{ url_for('admin_orders', kind='all') }}">все</a>
+    <span class="text-muted">•</span>
+    <a class="link-light" href="{{ url_for('admin_orders', kind='buy') }}">покупки</a>
+    <span class="text-muted">•</span>
+    <a class="link-light" href="{{ url_for('admin_orders', kind='rent') }}">аренды</a>
+  </div>
+  <a class="btn btn-outline-light" href="{{ url_for('admin_dashboard') }}">В панель</a>
+</div>
+
+{% for o in orders %}
+  <div class="card p-4 mb-3">
+    <div class="d-flex justify-content-between align-items-start gap-3">
+      <div>
+        <div class="h6 mb-1">
+          Пользователь: <span class="text-light">{{ o.user.username }}</span>
+          <span class="text-muted">•</span>
+          Книга: <a class="link-light" href="{{ url_for('book_detail', book_id=o.book.id) }}">{{ o.book.title }}</a>
+        </div>
+        <div class="small-meta">
+          Тип: {{ o.order_type }}
+          <span class="text-muted">•</span> Сумма: {{ o.price }} ₽
+          <span class="text-muted">•</span> Создан: {{ o.created_at.strftime("%d.%m.%Y %H:%M") }}
+        </div>
+      </div>
+      <div class="text-end">
+        {% if o.status == "active" %}
+          <span class="badge text-bg-success">active</span>
+        {% elif o.status == "overdue" %}
+          <span class="badge text-bg-danger">overdue</span>
+        {% else %}
+          <span class="badge text-bg-secondary">{{ o.status }}</span>
+        {% endif %}
+      </div>
+    </div>
+
+    {% if o.order_type == "rent" %}
+      <hr class="my-3">
+      <div class="d-flex flex-wrap gap-2">
+        <span class="badge text-bg-dark">Старт: {{ o.rent_start.strftime("%d.%m.%Y") }}</span>
+        <span class="badge text-bg-dark">Окончание: {{ o.rent_due.strftime("%d.%m.%Y") }}</span>
+        {% if o.reminder_sent_at %}
+          <span class="badge text-bg-warning">reminder sent: {{ o.reminder_sent_at.strftime("%d.%m.%Y %H:%M") }}</span>
+        {% else %}
+          <span class="badge text-bg-secondary">reminder: нет</span>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+{% else %}
+  <div class="card p-4">
+    <div class="text-muted">Заказов нет.</div>
+  </div>
+{% endfor %}
+
+{% endblock %}

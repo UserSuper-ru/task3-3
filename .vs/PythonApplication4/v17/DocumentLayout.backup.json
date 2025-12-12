@@ -1,0 +1,115 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4946EF3D-E8DE-4A49-B2E8-A53BFAA6C0E4}|PythonApplication4\\PythonApplication4.pyproj|C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\PythonApplication4\\app.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4946EF3D-E8DE-4A49-B2E8-A53BFAA6C0E4}|PythonApplication4\\PythonApplication4.pyproj|solutionrelative:PythonApplication4\\app.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4946EF3D-E8DE-4A49-B2E8-A53BFAA6C0E4}|PythonApplication4\\PythonApplication4.pyproj|C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\PythonApplication4\\models.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4946EF3D-E8DE-4A49-B2E8-A53BFAA6C0E4}|PythonApplication4\\PythonApplication4.pyproj|solutionrelative:PythonApplication4\\models.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4946EF3D-E8DE-4A49-B2E8-A53BFAA6C0E4}|PythonApplication4\\PythonApplication4.pyproj|C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\PythonApplication4\\config.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4946EF3D-E8DE-4A49-B2E8-A53BFAA6C0E4}|PythonApplication4\\PythonApplication4.pyproj|solutionrelative:PythonApplication4\\config.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4946EF3D-E8DE-4A49-B2E8-A53BFAA6C0E4}|PythonApplication4\\PythonApplication4.pyproj|C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\PythonApplication4\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4946EF3D-E8DE-4A49-B2E8-A53BFAA6C0E4}|PythonApplication4\\PythonApplication4.pyproj|solutionrelative:PythonApplication4\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4946EF3D-E8DE-4A49-B2E8-A53BFAA6C0E4}|PythonApplication4\\PythonApplication4.pyproj|C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\PythonApplication4\\seed.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4946EF3D-E8DE-4A49-B2E8-A53BFAA6C0E4}|PythonApplication4\\PythonApplication4.pyproj|solutionrelative:PythonApplication4\\seed.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "config.py",
+              "DocumentMoniker": "C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\PythonApplication4\\config.py",
+              "RelativeDocumentMoniker": "PythonApplication4\\config.py",
+              "ToolTip": "C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\PythonApplication4\\config.py",
+              "RelativeToolTip": "PythonApplication4\\config.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-12-12T12:43:38.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "forms.py",
+              "DocumentMoniker": "C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\PythonApplication4\\forms.py",
+              "RelativeDocumentMoniker": "PythonApplication4\\forms.py",
+              "ToolTip": "C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\PythonApplication4\\forms.py",
+              "RelativeToolTip": "PythonApplication4\\forms.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-12-12T12:43:37.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "models.py",
+              "DocumentMoniker": "C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\PythonApplication4\\models.py",
+              "RelativeDocumentMoniker": "PythonApplication4\\models.py",
+              "ToolTip": "C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\PythonApplication4\\models.py",
+              "RelativeToolTip": "PythonApplication4\\models.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-12-12T12:43:37.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "seed.py",
+              "DocumentMoniker": "C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\PythonApplication4\\seed.py",
+              "RelativeDocumentMoniker": "PythonApplication4\\seed.py",
+              "ToolTip": "C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\PythonApplication4\\seed.py",
+              "RelativeToolTip": "PythonApplication4\\seed.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-12-12T12:43:36.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "app.py",
+              "DocumentMoniker": "C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\PythonApplication4\\app.py",
+              "RelativeDocumentMoniker": "PythonApplication4\\app.py",
+              "ToolTip": "C:\\Users\\Mykyta Smolenskyi\\Desktop\\PythonApplication4\\PythonApplication4\\app.py*",
+              "RelativeToolTip": "PythonApplication4\\app.py*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-12-12T12:37:04.429Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1372,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

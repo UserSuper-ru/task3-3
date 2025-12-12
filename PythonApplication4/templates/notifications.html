@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% set content_title = "Уведомления" %}
+{% block content %}
+
+<div class="card p-4 mb-3">
+  <div class="text-muted">
+    Напоминания об окончании аренды приходят автоматически (планировщик проверяет аренды каждый час).
+  </div>
+</div>
+
+{% for n in items %}
+  <div class="card p-4 mb-3">
+    <div class="d-flex justify-content-between align-items-start gap-3">
+      <div>
+        <div class="h6 mb-1">{{ n.title }}</div>
+        <div class="text-muted">{{ n.body }}</div>
+        <div class="text-muted small mt-2">{{ n.created_at.strftime("%d.%m.%Y %H:%M") }}</div>
+      </div>
+      <div class="text-end">
+        {% if n.is_read %}
+          <span class="badge text-bg-secondary">прочитано</span>
+        {% else %}
+          <span class="badge text-bg-warning">новое</span>
+          <form method="post" action="{{ url_for('mark_notification_read', n_id=n.id) }}" class="mt-2">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <button class="btn btn-sm btn-light" type="submit">Отметить</button>
+          </form>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+{% else %}
+  <div class="card p-4">
+    <div class="text-muted">Уведомлений нет.</div>
+  </div>
+{% endfor %}
+
+{% endblock %}
